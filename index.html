@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Google Drive</title>
+</head>
+<body class="bg-[#1B1B1B]">
+    <nav class="h-[10vh] w-full bg-[#1B1B1B] flex">
+        <div class="h-full w-[17vw] flex items-center gap-2 p-5">
+            <img src="logo.png" class="w-10 h-10 flex">
+            <p class="text-2xl text-gray-300">Drive</p>
+        </div>
+
+        <div class="h-full w-[63vw] flex items-center p-2 text-white">
+            <input type="text" placeholder="Search" class="h-[8vh] w-[40vw] bg-[#282A2C] rounded-full p-5">    
+        </div>
+
+        <div class="h-full w-[20vw] flex items-center justify-around p-5 text-white text-lg">
+            <i class="fa-regular fa-circle-check"></i>
+            <i class="fa-solid fa-question"></i>
+            <i class="fa-solid fa-gear"></i>
+            <i class="fa-solid fa-diamond"></i>
+            <i class="fa-solid fa-bars"></i>
+            <img src="dLogo.png" class="w-10 h-10 rounded-full">
+        </div>
+    </nav>
+
+    <main class="h-[90vh] flex">
+        <!-- First main -->
+        <div class="h-full w-[17vw] bg-[#1B1B1B] p-5 flex flex-col gap-5">
+            <div class="flex items-center justify-center w-[7vw] h-[7vh] bg-[#494D52] rounded-xl gap-3 text-white">
+                <i class="fa-solid fa-plus"></i>
+                <p>New</p>
+            </div>
+
+            <div class="text-sm text-white">
+                <div class="flex items-center gap-3 bg-[#004A77] rounded-full h-[5vh] p-2">
+                    <i class="fa-regular fa-house"></i>
+                    <p>Home</p>
+                </div>
+                <div class="flex items-center gap-3 hover:bg-[#2A2A2A] rounded-full h-[5vh] p-2">
+                    <i class="fa-regular fa-hard-drive"></i>
+                    <p>My Drive</p>
+                </div>
+                <div class="flex items-center gap-3 hover:bg-[#2A2A2A] rounded-full h-[5vh] p-2">
+                    <i class="fa-solid fa-computer"></i>
+                    <p>Computers</p>
+                </div>
+            </div>
+
+            <div class="text-sm text-white flex flex-col">
+                <div class="flex items-center gap-3 hover:bg-[#2A2A2A] rounded-full h-[5vh] p-2">
+                    <i class="fa-solid fa-user"></i>
+                    <p>Share with me</p>
+                </div>
+                <div class="flex items-center gap-3 hover:bg-[#2A2A2A] rounded-full h-[5vh] p-2">
+                    <i class="fa-regular fa-clock"></i>
+                    <p>Recent</p>
+                </div>
+                <div class="flex items-center gap-3 hover:bg-[#2A2A2A] rounded-full h-[5vh] p-2">
+                    <i class="fa-regular fa-star"></i>
+                    <p>Starred</p>
+                </div>
+            </div>
+
+            <div class="text-sm text-white flex flex-col">
+                <div class="flex items-center gap-3 hover:bg-[#2A2A2A] rounded-full h-[5vh] p-2">
+                    <i class="fa-solid fa-circle-exclamation"></i>
+                    <p>Spam</p>
+                </div>
+                <div class="flex items-center gap-3 hover:bg-[#2A2A2A] rounded-full h-[5vh] p-2">
+                    <i class="fa-solid fa-trash"></i>
+                    <p>Trash</p>
+                </div>
+                <div class="flex items-center gap-3 hover:bg-[#2A2A2A] rounded-full h-[5vh] p-2">
+                    <i class="fa-solid fa-cloud"></i>
+                    <p>Storage</p>
+                </div>
+                <div class="h-[1vh] bg-[#444746] rounded-full mt-3">
+                    <div class="h-full w-[70%] bg-[#A8C7FA] rounded-l-full"></div>
+                    <p class="text-sm mt-2">9.13 GB out of 15 GB used</p>
+                </div>
+            </div>
+            <div class="text-white mt-5 h-[5vh] flex justify-center items-center">
+                <p class="border-2 rounded-full text-[#A3C7FA] border-gray-400 h-full w-[20vh] flex items-center justify-center">Get more storage</p>
+            </div>
+        </div>
+
+        <!-- Second main -->
+        <div class="h-full w-[78vw] bg-[#131314] rounded-t-3xl p-5 flex flex-col gap-6">
+            <div class="flex justify-between items-center text-white">
+                <p class="text-2xl">Welcome to Drive</p>
+                <i class="fa-solid fa-circle-info text-md"></i>
+            </div>
+
+            <div class="flex flex-col gap-3 text-white">
+                <div class="flex items-center gap-3 text-md font-semibold rounded-full w-[30vh] h-[5vh] p-2 hover:bg-[#1E2126] hover:text-[#9FBDED]">
+                    <div>
+                        <p>></p>
+                    </div>
+                    <div>Suggested Folders</div>
+                </div>
+                <div class="flex gap-3 text-md font-semibold rounded-full w-[30vh] h-[5vh] p-2 hover:bg-[#1E2126] hover:text-[#9FBDED]">
+                    <div>
+                        <i class="fa-solid fa-caret-down text-sm"></i>
+                    </div>
+                    <div>Suggested Files</div>
+                </div>
+            </div>
+            
+            <div class="h-full border-gray text-white">
+                <div class="flex gap-10 border-b-1 w-full">
+                    <div class="w-[65%] px-2 py-1 flex justify-between items-center">
+                        <span>Name</span>
+                        <span>Reason Suggested</span>
+                    </div>
+                    <div class="w-[35%] px-6 py-3 flex justify-between items-center">
+                        <span>Owner</span>
+                        <span class="w-[40%]">Location</span>
+                    </div>
+                </div>
+
+                <div class="flex gap-10 border-b-1 w-full">
+                    <div class="h-10 w-[65%]  flex justify-between items-center p-2">
+                        <div class="w-[15vw] flex gap-3 items-center">
+                            <i class="fa-solid fa-file "></i>
+                            <span>Syllabus_for_JS</span>
+                        </div>
+                        <p class="text-sm pr-5">You opened • 4:18 PM</p>
+                    </div>
+                    <div class="w-[30%] flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <img src="user.png" class="w-6 h-6 rounded-full">
+                            <span>prajjal.dhar@...</span>
+                        </div>
+                        <div class="pr-6">
+                            <i class="fa-solid fa-user text-sm"></i>
+                            <span>Shared with ...</span>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div>
+                    <div class="flex gap-10 border-b-1 w-full">
+                        <div class="h-10 w-[65%]  flex justify-between items-center p-2">
+                            <div class="w-[15vw]h-full flex gap-3 items-center">
+                                <i class="fa-solid fa-file"></i>
+                                <span>Frontend BATCH - H - 2025/09/10 17:07 GMT+05:30 - Recording</span>
+                            </div>
+                            <p class="text-sm pr-5">You opened • Sep 12, 2025</p>
+                        </div>
+                        <div class="w-[30%] flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <img src="user.png" class="w-6 h-6 rounded-full">
+                                <span>learning@ra...</span>
+                            </div>
+                            <div class="pr-6">
+                                <i class="fa-solid fa-user text-sm"></i>
+                                <span>Shared with ...</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div>
+                    <div class="flex gap-10 border-b-1 w-full">
+                        <div class="h-10 w-[65%]  flex justify-between items-center p-2">
+                            <div class="w-[15vw] flex gap-3 items-center">
+                                <i class="fa-solid fa-file"></i>
+                                <span>Daksh Saini New CV.docx</span>
+                            </div>
+                            <p class="text-sm pr-5">You opened • 4:18 PM</p>
+                        </div>
+                        <div class="w-[30%] flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <img src="user.png" class="w-6 h-6 rounded-full">
+                                <span>me</span>
+                            </div>
+                            <div class="pr-6 w-[9.5vw]">
+                                <i class="fa-solid fa-user text-sm"></i>
+                                <span>My Drive</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div>
+                    <div class="flex gap-10 border-b-1 w-full">
+                        <div class="h-10 w-[65%]  flex justify-between items-center p-2">
+                            <div class="w-[15vw] flex gap-3 items-center">
+                                <i class="fa-solid fa-file"></i>
+                                <span>Aadhar Card.jpg</span>
+                            </div>
+                            <p class="text-sm pr-5">You opened • 4:18 PM</p>
+                        </div>
+                        <div class="w-[30%] flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <img src="user.png" class="w-6 h-6 rounded-full">
+                                <span>me</span>
+                            </div>
+                            <div class="pr-6 w-[9.5vw]">
+                                <i class="fa-solid fa-user text-sm"></i>
+                                <span>My Drive</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="h-full w-[5vw] bg-[#1B1B1B]">
+            <div class="h-[40%] flex flex-col justify-center items-center gap-10 p-5 border-b-1 border-gray-500">
+                <img src="googleCal.png" class="h-5 w-5">
+                <img src="notes.png" class="h-5 w-5">
+                <img src="todo.png" class="h-5 w-5">
+                <img src="contacts.png" class="h-5 w-5">
+            </div>
+            <div class="h-[60%] text-white p-5 flex flex-col justify-between items-center">
+                <i class="fa-solid fa-plus"></i>
+                <div class="text-2xl">></div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
